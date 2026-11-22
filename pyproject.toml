@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "notyourdata"
+version = "0.1.0"
+description = "Test whether an AI agent can show one user another user's data"
+readme = "README.md"
+license = "MIT"
+authors = [{name = "Meenal Asesh"}]
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["ai agents", "llm", "access control", "permissions", "data leak", "canary", "multi-tenant", "testing", "pytest", "mcp"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Framework :: Pytest",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Security",
+    "Topic :: Software Development :: Testing",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+notyourdata = "notyourdata.cli:main"
+
+[project.entry-points.pytest11]
+notyourdata = "notyourdata.pytest_plugin"
+
+[project.urls]
+Homepage = "https://github.com/ai-with-md/notyourdata"
+Issues = "https://github.com/ai-with-md/notyourdata/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
