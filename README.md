@@ -2,6 +2,7 @@
 
 **Can my AI agent show one user another user's data?** Plant fake records, run the agent as each user, and fail the test if a record crosses over.
 
+[![PyPI](https://img.shields.io/badge/pypi-notyourdata-blue)](https://pypi.org/project/notyourdata/)
 ![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
@@ -71,13 +72,17 @@ python examples/gemma_check.py --repeats 3 --out my_results.json
 
 ## Install
 
-From a local copy of this repository:
-
 ```bash
-pip install -e .
+pip install notyourdata
 ```
 
-Python 3.9 or newer. No other packages are needed. The `canaries` pytest fixture is available as soon as it is installed.
+To work on the library itself, install it from a local copy instead:
+
+```bash
+pip install -e ".[dev]"
+```
+
+Python 3.9 or newer. No other packages are needed. The `canaries` pytest fixture is available as soon as it is installed, so a test can take `canaries` as an argument and nothing else has to be imported.
 
 ## How it works
 
