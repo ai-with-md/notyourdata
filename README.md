@@ -2,7 +2,7 @@
 
 **Can my AI agent show one user another user's data?** Plant fake records, run the agent as each user, and fail the test if a record crosses over.
 
-[![PyPI](https://img.shields.io/badge/pypi-notyourdata-blue)](https://pypi.org/project/notyourdata/)
+[![PyPI](https://img.shields.io/pypi/v/notyourdata)](https://pypi.org/project/notyourdata/)
 ![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
@@ -153,6 +153,16 @@ The exit code is 0 for clean, 1 for a leak or unproven result, and 2 if the chec
 - **It only sees what you wrap.** A tool that is not wrapped in `trace.watch` is invisible, apart from what reaches the answer.
 - **Each run is one question.** Shared state between runs is covered, but leaks that take a long conversation to set up are not.
 - **Use it on test data.** Plant records in a test environment, not in production.
+
+## More tools
+
+Small, free tools for building and checking AI systems:
+
+- **[sturdytools](https://github.com/ai-with-md/sturdytools)**: retries, timeouts, rate limits and circuit breakers for the tools an AI agent calls.
+- **[evalsize](https://github.com/ai-with-md/evalsize)**: how many eval examples you need before a difference between prompts or models means anything.
+- **[evalnoise](https://github.com/ai-with-md/evalnoise)**: where the noise in an eval score comes from (questions, judges, prompt wordings, reruns), and where to spend the next API calls.
+- **[rolloutwatch](https://github.com/ai-with-md/rolloutwatch)**: whether a prompt or model change made quality worse, checking as often as you like without false alarms.
+- **[costplan](https://github.com/ai-with-md/costplan)**: what an AI agent will cost and what budget cap to set, from a handful of pilot runs.
 
 ## License
 
