@@ -1,8 +1,8 @@
 """Render docs/social-preview.png, the card GitHub shows when the repo is shared.
 
 The house look for a library: a light surface, one accent colour, the install
-command, and the one line that says what the library is for. Upload it by hand in
-Settings, General, Social preview, as GitHub has no API for it.
+command, and the one line that says what the library is for. GitHub has no API for
+the social preview, so the file is set in the repository settings.
 
 Needs pillow and matplotlib's font lookup. Run with `python scripts/social_preview.py`.
 """
